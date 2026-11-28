@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TEST POUR LES ZGEG DES TENEBRES</title>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="app-container">
+    
+    <!-- ÉCRAN 1 : ACCUEIL -->
+    <section id="screen-start" class="card active">
+      <div class="badge">Quel types de zgeg es tu</div>
+      <h1 id="quiz-title">TEST POUR LES ZGEG DES TENEBRES</h1>
+      <p id="quiz-desc">Bismillah c'est les ténébres </p>
+      <button id="btn-start" type="button" class="btn-3d primary">Suce doucement</button>
+    </section>
+
+    <!-- ÉCRAN 2 : QUESTIONS -->
+    <section id="screen-quiz" class="card hidden">
+      <div class="progress-wrapper">
+        <div class="progress-info">
+          <span id="question-counter">Question 1 / 53</span>
+          <span id="question-type-badge" class="type-badge">Score exact</span>
+        </div>
+        <div class="progress-bar-bg">
+          <div id="progress-fill" class="progress-bar-fill"></div>
+        </div>
+      </div>
+
+      <h2 id="question-text">La question s'affichera ici</h2>
+      
+      <div id="options-container" class="options-list"></div>
+    </section>
+
+    <!-- ÉCRAN 3 : RÉSULTATS -->
+    <section id="screen-result" class="card hidden">
+      <div class="result-header">
+        <span class="badge">Verdict final</span>
+        <h2 id="result-title">Nom du Profil</h2>
+        <p id="result-desc">Description détaillée de ton profil...</p>
+        <img id="result-profile-image" class="result-profile-image hidden" alt="Photo du profil">
+      </div>
+
+      <!-- Bloc Score avec animation circulaire -->
+      <div class="stats-box score-circle-box">
+        <h3>Score global (bonnes réponses)</h3>
+        <div class="circle-wrapper">
+          <svg class="score-ring" width="156" height="156" viewBox="0 0 156 156">
+            <circle class="ring-bg" cx="78" cy="78" r="64" stroke-width="12" fill="none" />
+            <circle id="ring-progress" class="ring-progress" cx="78" cy="78" r="64" stroke-width="12" fill="none" />
+          </svg>
+          <div class="circle-inner">
+            <span id="score-value" class="circle-score">0</span>
+            <span class="circle-total">/ <span id="score-total">0</span></span>
+            <span id="score-percent" class="circle-percent">0 %</span>
+          </div>
+        </div>
+        <p id="score-comment" class="score-comment"></p>
+      </div>
+
+      <!-- Bloc Répartition de personnalité -->
+      <div class="stats-box">
+        <h3>Répartition de ta personnalité</h3>
+        <div id="personality-bars" class="bars-container"></div>
+      </div>
+
+      <!-- Bloc Correction des questions -->
+      <div class="stats-box">
+        <h3>Correction des questions à score</h3>
+        <div id="review-list" class="review-list"></div>
+      </div>
+
+      <button id="btn-restart" type="button" class="btn-3d secondary">Recommencer le test</button>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+  <audio id="result-music" src="Resultat.mp3" preload="auto"></audio>
+</body>
+</html>
