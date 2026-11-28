@@ -89,17 +89,17 @@ const QUESTIONS = [
   },
   {
     type: "score",
-    question: "QUI EST DEJA TOMBER DANS LE LAC DE USTHB ?( FAITES GENRE VOUS SAVEZ PAS)",
+    question: "QUI EST DEJA TOMBEE DANS LE LAC DE USTHB ?( FAITES GENRE VOUS SAVEZ PAS)",
     options: makeScoreOptions("LIDIA")
   },
   {
     type: "score",
-    question: "QUI A DEJA MIS DE LA MAIZENA DANS SON FIAK (il sniff avec son trdl)",
+    question: "QUI A DEJA MIS DE LA MAIZENA DANS SON FIAK (il sniff avec son trdq)",
     options: makeScoreOptions("SID")
   },
   {
     type: "score",
-    question: "QUI A DEJA ECRIT UN PDF DE 2500 MOTS BOURREE A SON EX ET L'A BLOQUE APRES",
+    question: "QUI A DEJA ECRIT UN PDF DE 2500 MOTS BOURREE A SON EX ET L'A BLOQUE APRES ( reviens stp )",
     options: makeScoreOptions("LIDIA")
   },
   {
@@ -124,7 +124,7 @@ const QUESTIONS = [
   },
   {
     type: "score",
-    question: "QUI DEJA PRIS DE LA DROGUE EN PENSANT QUE C'ETAIT DES GUMMIES",
+    question: "QUI A DEJA PRIS DE LA DROGUE EN PENSANT QUE C'ETAIT DES GUMMIES",
     options: makeScoreOptions("LIDIA")
   },
   {
@@ -155,7 +155,7 @@ const QUESTIONS = [
   {
     type: "score",
     question: "QUI EST POTE AVEC L'EX DE SON EX",
-    options: makeScoreOptions("ROSS")
+    options: makeScoreOptions("DANIL")
   },
   {
     type: "score",
@@ -246,7 +246,7 @@ const QUESTIONS = [
   // --- QUESTIONS DE PERSONNALITÉ ---
   {
     type: "personality",
-    question: "DEJA DEJA ESCEQUE LIDIA CHIKOURET DENYA",
+    question: "DEJA DEJA ES CE QUE LIDIA CHIKOURET DENYA",
     options: [
       {
         text: "oui cest la goat des goats je lui fais des bébés tout les matins bulot bulot",
@@ -309,7 +309,7 @@ const QUESTIONS = [
         points: { DANIL: 1 }
       },
       {
-        text: "clopes on est des zhommes nous ( il est choppa un cancer des pumons 2 semaines plus tard )",
+        text: "clopes on est des zhommes nous ( il choppa un cancer des pumons 2 semaines plus tard )",
         points: { LIDIA: 1 }
       },
       {
@@ -375,7 +375,7 @@ const QUESTIONS = [
         points: { CHAIMA: 1 }
       },
       {
-        text: "TOIIIIIIIIIII ( ayez la ref stp )",
+        text: "TOIIIIIIIIIII ( ayez la ref svp)",
         points: { DANIL: 1 }
       }
     ]
@@ -471,7 +471,7 @@ const QUESTIONS = [
         points: { CHAIMA: 1 }
       },
       {
-        text: "Feu",
+        text: "Feu ( psq t'es en chaleur heinnnn)",
         points: { AMINE: 1, ROSS: 1 }
       },
       {
