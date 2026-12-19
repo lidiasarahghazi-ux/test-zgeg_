@@ -24,7 +24,7 @@ function makeScoreOptions(correctPerson) {
 const PROFILES = {
   LIDIA: {
     title: "LIDIA",
-    description: "si tu as eu lidia ( aka la bonnasse sublime qui sent la rose) fais gaffe a pas tomber dans le lac, tié intelligente et chargee en bas, des gouts en mecs et nourritures douteux mais nempeche un gros coeur autant que ses bzez...jamais dans lexcée( aka la reine de l'exagération). seul point faible : Racym."
+    description: "si tu as eu lidia ( aka la bonnasse sublime qui sent la rose) fais gaffe a pas tomber dans le lac, tié intelligente et chargee en bas, des gouts en mecs et nourritures douteux mais nempeche un gros coeur autant que ses bzez...jamais dans lexcée( aka la reine de l'exagération). seul point faible : La teube de vous savez qui."
   },
   CHAIMA: {
     title: "CHAIMA",
@@ -338,10 +338,10 @@ const QUESTIONS = [
   },
   {
     type: "personality",
-    question: "Racym de lidia ou Racim de Radia",
+    question: "la mosseba a lunettes de lidia ou le zgeg de Radia",
     options: [
       {
-        text: "le blond a lunettes batard de lidia qui envoie son zgeg",
+        text: "le bigleux prime batard de lidia qui envoie son zgeg",
         points: { LIDIA: 1 }
       },
       {
