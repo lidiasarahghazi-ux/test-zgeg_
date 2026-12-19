@@ -28,7 +28,7 @@ const PROFILES = {
   },
   CHAIMA: {
     title: "CHAIMA",
-    description: "Si tu as eu chaima sache que t'es la/le goat ( cest elle qui m'oblige a écrire send help ) tu es probablement fatiguée d'ecouter les situationships fatiguée de tes potes, ta capacité a créé des refs surpasse celle de TK78  mais ta maturité et ta franchise font que tu restes l'element clé de nos vies ( je t'aime ma couille ). seul point faible: la photo de profil de bach le blanc (elle meme elle sait )  .",
+    description: "Si tu as eu chaima sache que t'es la/le goat ( cest elle qui m'oblige a écrire send help ) tu es probablement fatiguée d'écouter les situationships fatiguée de tes potes, ta capacité a créé des refs surpasse celle de TK78  mais ta maturité et ta franchise font que tu restes l'element clé de nos vies ( je t'aime ma couille ). seul point faible: la photo de profil de bach le blanc (elle meme elle sait )  .",
     image: "Chaima.jpg"
   },
   ROSS: {
